@@ -133,7 +133,7 @@ Completing this challenge gave me:
 
   
 
-[![Udemy Certificate](certificate/udemy-certificate.jpg)](https://www.udemy.com/certificate/UC-7a0b8c95-1a4a-4955-8a08-8693fdbbc11a/)
+[![Udemy Certificate](certificate/udemy-certificate.png)](https://www.udemy.com/certificate/UC-7a0b8c95-1a4a-4955-8a08-8693fdbbc11a/)
 
 
 
